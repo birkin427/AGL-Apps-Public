@@ -1,6 +1,7 @@
 # AGL Apps 公开版
 
-这是面向 BetterMEB 用户的公开版插件仓库，提供灯光精灵、日夜自动模式和 N-SPORT 电子声浪。
+这是面向 BetterMEB 用户的公开版插件仓库，提供灯光精灵、日夜自动模式、N-SPORT 电子声浪、
+CarLife 全屏与自动连接、方向盘按键增强、控制台、OK 触摸重置里程、腾讯我的车定位弹窗修复等插件。
 
 [仓库主页](https://github.com/vw-id-headunit-lab/AGL-Apps-Public)用于浏览说明与源码，[Releases](https://github.com/vw-id-headunit-lab/AGL-Apps-Public/releases)提供安装包下载，可在 BetterMEB Web 本地上传安装。
 
@@ -11,12 +12,15 @@
 | [灯光精灵 / SmartLight](plugins/smartlight-agl/docs/bettermeb.md) | 0.5.5 | 2995、3001 | 仪表导航转向联动 ID.Light，按车速提前提醒，并处理异常断电后遗留的灯带请求。 |
 | [日夜自动模式](plugins/auto-day-night/README.md) | 0.2.6 | 2995、3001（实验） | 跟随原厂日夜信号切换主题，默认 0.5 秒渐变、3 分钟自动切换间隔，可手动选择日间或夜间。 |
 | [N-SPORT 电子声浪](plugins/nsport-studio/README.md) | 1.0.6 | 2961、2995、3001（实验） | 五种发动机音色、Web 控制台与原生界面；默认关闭自启和播放。 |
-| [方向盘按键增强](plugins/steering-key-enhance/README.md) | 1.0.0 | 2995 | 语音键接听/挂断与语音助手选择，OK 键控制 CarLife 播放/暂停；默认关闭自启，BetterMEB 安装包实车待验。 |
-| [控制台](plugins/bench-console/README.md) | 1.0.2 | 3001 | 原厂应用网格中的终端入口，支持 USB 键盘执行命令和回显。 |
+| [CarLife 全屏](plugins/carlife-fullscreen/README.md) | 0.1.2 | 2961、2978、2995、3001（指定 HMI） | CarLife 投屏按实际屏幕全屏显示并隐藏侧栏，退出恢复；更新需重启 HMI，视频清晰度与触摸映射仍需实车确认。 |
+| [CarLife 自动连接](plugins/carlife-autoconnect/README.md) | 0.1.2 | 2995 | 手机发起无线 CarLife 后车机自动连接；需连接车机热点与蓝牙，默认关闭自启，实车待验证。 |
+| [方向盘按键增强](plugins/steering-key-enhance/README.md) | 1.0.1 | 2995 | 语音键接听/挂断与语音助手选择，OK 键控制 CarLife 播放/暂停；默认关闭自启，BetterMEB 安装包实车待验。 |
+| [控制台](plugins/bench-console/README.md) | 1.0.3 | 3001 | 原厂应用网格中的终端入口，支持 USB 键盘执行命令和回显。 |
 | [OK 触摸重置里程](plugins/ok-trip-reset/README.md) | 0.1.0 | 2995 | 轻触 OK 后抬手，清零小仪表当前显示的「自启动起」或「累计」。保留原厂短按，默认关闭自启。 |
 | [腾讯我的车定位弹窗修复](plugins/favw-tencent-mycar-fix/README.md) | 0.1.0 | 3001.01 | 修复一汽大众 ID 微信发送地点后不弹窗；启停会重启导航，默认关闭自启。 |
 
-插件的具体操作、作者信息和验证范围见各自说明。3001 为实验适配，N-SPORT 实车音频仍待验证。
+插件的具体操作、作者信息和验证范围见各自说明。3001 为实验适配（腾讯我的车定位弹窗修复仅适配
+3001.01），N-SPORT 实车音频仍待验证。
 
 ## 开发与发布
 
@@ -29,6 +33,8 @@
 - SmartLight：`plugins/smartlight-agl/deploy/plugins/smartlight-agl/manifest.json`。
 - 日夜自动模式：`plugins/auto-day-night/manifest.json`。
 - N-SPORT：`plugins/nsport-studio/manifest.json`。
+- CarLife 全屏：`plugins/carlife-fullscreen/manifest.json`。
+- CarLife 自动连接：`plugins/carlife-autoconnect/manifest.json`。
 - 方向盘按键增强：`plugins/steering-key-enhance/manifest.json`。
 - 控制台：`plugins/bench-console/manifest.json`。
 - OK 触摸重置里程：`plugins/ok-trip-reset/manifest.json`。
